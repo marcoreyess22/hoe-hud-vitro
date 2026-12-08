@@ -5,6 +5,7 @@ Simulation files and analysis code for the final challenge of **F2005B – Anál
 The project designs and evaluates, entirely in simulation, a **reflective holographic optical element (HOE)** placed on laminated windshield glass so that a driver sees a **virtual image 2 m away**, as in a head-up display (HUD). The model is built in six stages, starting from a flat HOE that reconstructs a single point and ending with an HOE whose curvature comes from Vitro's windshield CAD and that forms a recognizable extended image.
 
 **Team 2:** Carlos Emiliano Ramírez Martínez, Elsa Laura Lazcano González, Andrés Riojas Garza, Marco Antonio Reyes Minjárez, Emil Winkler Partida, David Alfonso Bueno Nachón
+
 **Instructors:** Raúl Ignacio Hernández Aranda, Adad Yepiz Escalante
 
 ---
